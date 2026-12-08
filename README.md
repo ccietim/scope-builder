@@ -1,5 +1,7 @@
 # CSW Scope Builder
 
+> **Disclaimer: use at your own risk.** See [Disclaimer](#disclaimer) below.
+
 Interactive CLI for Cisco Secure Workload (CSW / Tetration) that builds child
 scopes from inventory tags. It walks you from tenant selection through scope
 browsing and tag selection to a draft preview, and only pushes changes to CSW
@@ -85,6 +87,31 @@ Push these scopes to CSW? (yes/no):
   certificate.
 - **Exclusions**: before the draft, you can exclude children whose names
   contain given substrings.
+
+## Disclaimer
+
+This is an independent, community project. It is **not** affiliated with,
+endorsed by, or supported by Cisco Systems, Inc. "Cisco", "Secure Workload"
+and "Tetration" are trademarks of their respective owners.
+
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. USE IT AT YOUR
+OWN RISK.
+
+- This tool **creates and commits scopes in a live CSW tenant**. Scope changes
+  can affect policy enforcement, workload visibility and segmentation. Misuse or
+  bugs could cause outages or security gaps.
+- **Test in a lab or non-production tenant first**, and review the draft output
+  carefully before confirming a push or commit.
+- The commit step applies to the entire root scope, including pending changes
+  made by other users.
+- You are solely responsible for protecting your API credentials. Never commit
+  `api_credentials.json` or share your API key and secret.
+- The authors and contributors accept no liability for any damages, data loss,
+  downtime or other consequences arising from the use of this software.
+
+## License
+
+Released under the [MIT License](LICENSE).
 
 ## Tips
 

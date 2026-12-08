@@ -4,5 +4,6 @@
 # Allow only the files that belong in the repo
 !.gitignore
 !README.md
+!LICENSE
 !scope-builder.py
 !requirements.txt

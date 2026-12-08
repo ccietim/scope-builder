@@ -1,0 +1,8 @@
+# Ignore everything by default (credentials must never be committed)
+*
+
+# Allow only the files that belong in the repo
+!.gitignore
+!README.md
+!scope-builder.py
+!requirements.txt
